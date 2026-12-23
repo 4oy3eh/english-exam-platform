@@ -57,9 +57,6 @@ htmlcov/
 /results/
 /reports/
 
-# Exception: the committed deploy fixtures DO ship the test audio (via git-lfs)
-# so a fresh container/web deploy has real content. See deploy/fixtures/.
-!/deploy/fixtures/assets/*.mp3
 
 # Editor / OS
 .vscode/

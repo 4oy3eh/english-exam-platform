@@ -119,6 +119,8 @@ def per_part_test(test_id: str = "pp") -> ExamTest:
 # --------------------------------------------------------------------------- #
 @pytest.mark.parametrize("name", ["a2-2022.json", "b1-2022.json", "movers-vol2.json"])
 def test_every_bundled_fixture_is_still_one_track(name: str) -> None:
+    if not (FIXTURES / name).exists():
+        pytest.skip("the exams moved to the private english-school-content repository")
     test = ExamTest.model_validate(json.loads((FIXTURES / name).read_text("utf-8")))
     tracks = listening_tracks(test.sections)
     assert len(tracks) == 1
