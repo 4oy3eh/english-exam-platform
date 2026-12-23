@@ -1,5 +1,10 @@
 # English School — exam & IQ testing platform
 
+> **Exams moved.** The exams that used to ship in `deploy/fixtures/` (A2 Key 2022,
+> B1 Preliminary 2022, Movers 2022 with their pictures and recordings) now live in a
+> separate private repository for all exams and other content, next to the new
+> version of the platform. A fresh deploy of this version starts with an empty bank.
+
 **End-of-year testing for a language school: every student takes the exam on their own
 device, gets graded the moment they submit, and the teacher receives per-skill feedback
 plus evidence-based integrity flags — not a hunch.**
